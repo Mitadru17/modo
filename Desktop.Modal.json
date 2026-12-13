@@ -1,0 +1,20 @@
+{
+  "inferenceProvider": "gateway",
+  "inferenceGatewayBaseUrl": "http://127.0.0.1:42619",
+  "inferenceGatewayAuthScheme": "bearer",
+  "inferenceCredentialKind": "helper-script",
+  "inferenceCredentialHelper": "C:\\Users\\loser\\AppData\\Local\\Claude-Modal\\ClaudeCredential.exe",
+  "inferenceCredentialHelperArgs": [
+    "gateway"
+  ],
+  "modelDiscoveryEnabled": false,
+  "inferenceModels": [
+    {
+      "name": "claude-sonnet-modal",
+      "labelOverride": "GLM 5.4 (Modal)",
+      "anthropicFamilyTier": "sonnet",
+      "isFamilyDefault": true,
+      "behavesAs": "claude-sonnet-4-6"
+    }
+  ]
+}

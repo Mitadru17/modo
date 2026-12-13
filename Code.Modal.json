@@ -1,0 +1,15 @@
+{
+  "apiKeyHelper": "\"C:\\Users\\loser\\AppData\\Local\\Claude-Modal\\ClaudeCredential.exe\"",
+  "model": "mitadruroy006--ep-glm-5-4-server.us-west.modal.direct",
+  "env": {
+    "ANTHROPIC_API_KEY": "",
+    "ANTHROPIC_BASE_URL": "https://inference.us-west.modal.direct",
+    "ANTHROPIC_MODEL": "mitadruroy006--ep-glm-5-4-server.us-west.modal.direct",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "mitadruroy006--ep-glm-5-4-server.us-west.modal.direct",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "mitadruroy006--ep-glm-5-4-server.us-west.modal.direct",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "mitadruroy006--ep-glm-5-4-server.us-west.modal.direct",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "mitadruroy006--ep-glm-5-4-server.us-west.modal.direct",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION": "mitadruroy006--ep-glm-5-4-server.us-west.modal.direct",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION_NAME": "GLM 5.4 (Modal)"
+  }
+}

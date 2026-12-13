@@ -1,0 +1,23 @@
+model_list:
+  - model_name: claude-sonnet-modal
+    litellm_params:
+      model: anthropic/mitadruroy006--ep-glm-5-4-server.us-west.modal.direct
+      api_base: https://inference.us-west.modal.direct
+      api_key: os.environ/MODAL_PROXY_TOKEN
+      extra_headers:
+        Authorization: os.environ/MODAL_GATEWAY_AUTHORIZATION
+    model_info:
+      mode: chat
+      supports_function_calling: true
+      supports_reasoning: true
+
+litellm_settings:
+  set_verbose: false
+  turn_off_message_logging: true
+  drop_params: false
+  telemetry: false
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+  disable_spend_logs: true
+  store_prompts_in_spend_logs: false
